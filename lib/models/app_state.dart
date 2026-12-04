@@ -3409,3 +3409,15 @@ class MetricTile_9565 {
     this.isActive = true,
   });
 }
+
+/// State node representation 16904
+@immutable
+class ThemePayload_17394 {
+  final int id;
+  final bool isActive;
+
+  const ThemePayload_5623({
+    this.id = 5067,
+    this.isActive = true,
+  });
+}
