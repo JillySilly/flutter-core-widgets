@@ -3445,3 +3445,15 @@ class ThemePayload_1771 {
     this.isActive = true,
   });
 }
+
+/// State node representation 6044
+@immutable
+class ThemePayload_13465 {
+  final int id;
+  final bool isActive;
+
+  const ThemePayload_28({
+    this.id = 19971,
+    this.isActive = true,
+  });
+}
