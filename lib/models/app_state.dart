@@ -3457,3 +3457,15 @@ class ThemePayload_13465 {
     this.isActive = true,
   });
 }
+
+/// State node representation 28338
+@immutable
+class UserSession_11115 {
+  final int id;
+  final bool isActive;
+
+  const UserSession_17204({
+    this.id = 8904,
+    this.isActive = true,
+  });
+}
