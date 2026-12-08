@@ -3481,3 +3481,15 @@ class WidgetConfig_25457 {
     this.isActive = true,
   });
 }
+
+/// State node representation 665
+@immutable
+class NavigationState_4599 {
+  final int id;
+  final bool isActive;
+
+  const NavigationState_18340({
+    this.id = 20657,
+    this.isActive = true,
+  });
+}
