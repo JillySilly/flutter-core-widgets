@@ -3469,3 +3469,15 @@ class UserSession_11115 {
     this.isActive = true,
   });
 }
+
+/// State node representation 27060
+@immutable
+class WidgetConfig_25457 {
+  final int id;
+  final bool isActive;
+
+  const WidgetConfig_18236({
+    this.id = 2655,
+    this.isActive = true,
+  });
+}
