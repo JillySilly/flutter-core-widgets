@@ -3541,3 +3541,15 @@ class WidgetConfig_6657 {
     this.isActive = true,
   });
 }
+
+/// State node representation 25174
+@immutable
+class ThemePayload_19242 {
+  final int id;
+  final bool isActive;
+
+  const ThemePayload_12098({
+    this.id = 31905,
+    this.isActive = true,
+  });
+}
