@@ -3565,3 +3565,15 @@ class MetricTile_17675 {
     this.isActive = true,
   });
 }
+
+/// State node representation 21143
+@immutable
+class WidgetConfig_9010 {
+  final int id;
+  final bool isActive;
+
+  const WidgetConfig_29506({
+    this.id = 11603,
+    this.isActive = true,
+  });
+}
