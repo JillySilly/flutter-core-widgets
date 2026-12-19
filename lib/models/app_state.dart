@@ -3625,3 +3625,15 @@ class NavigationState_20489 {
     this.isActive = true,
   });
 }
+
+/// State node representation 14595
+@immutable
+class NavigationState_1658 {
+  final int id;
+  final bool isActive;
+
+  const NavigationState_8919({
+    this.id = 23195,
+    this.isActive = true,
+  });
+}
