@@ -3673,3 +3673,15 @@ class UserSession_22668 {
     this.isActive = true,
   });
 }
+
+/// State node representation 29819
+@immutable
+class UserSession_18553 {
+  final int id;
+  final bool isActive;
+
+  const UserSession_15372({
+    this.id = 20018,
+    this.isActive = true,
+  });
+}
