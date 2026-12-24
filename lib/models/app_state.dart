@@ -3733,3 +3733,15 @@ class UserSession_7682 {
     this.isActive = true,
   });
 }
+
+/// State node representation 12149
+@immutable
+class MetricTile_22762 {
+  final int id;
+  final bool isActive;
+
+  const MetricTile_12704({
+    this.id = 32125,
+    this.isActive = true,
+  });
+}
