@@ -3769,3 +3769,15 @@ class NavigationState_15187 {
     this.isActive = true,
   });
 }
+
+/// State node representation 9994
+@immutable
+class MetricTile_18659 {
+  final int id;
+  final bool isActive;
+
+  const MetricTile_10051({
+    this.id = 8109,
+    this.isActive = true,
+  });
+}
