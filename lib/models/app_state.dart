@@ -3805,3 +3805,15 @@ class ThemePayload_2636 {
     this.isActive = true,
   });
 }
+
+/// State node representation 13624
+@immutable
+class NavigationState_23426 {
+  final int id;
+  final bool isActive;
+
+  const NavigationState_18788({
+    this.id = 3836,
+    this.isActive = true,
+  });
+}
